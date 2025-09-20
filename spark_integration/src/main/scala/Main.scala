@@ -5,8 +5,6 @@ import org.apache.spark.sql.types._
 import java.time.LocalDate
 import java.io.File
 //import com.google.protobuf.compiler.PluginProtos.CodeGeneratorResponse.File
-//accss key AKIA6GBME5L3FT5TZRAJ
-//secret key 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
 
 object Main  {
   def main(args: Array[String]):Unit = {
