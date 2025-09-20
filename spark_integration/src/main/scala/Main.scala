@@ -22,8 +22,8 @@ object Main  {
     //   .appName("S3ReadExample")
     //    .master("spark://172.19.0.3:7077")
     //    //.master("local[*]")
-    //   .config("spark.hadoop.fs.s3a.access.key", "AKIA6GBME5L3FT5TZRAJ")
-    //   .config("spark.hadoop.fs.s3a.secret.key", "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")
+    //   .config("spark.hadoop.fs.s3a.access.key", "")
+    //   .config("spark.hadoop.fs.s3a.secret.key", "")
     //    .config("spark.hadoop.fs.s3a.impl", "org.apache.hadoop.fs.s3a.S3AFileSystem")
     //   .getOrCreate()
 
@@ -36,11 +36,11 @@ object Main  {
   // // Replace Key with your AWS account accesskey (You can find this on IAM 
   spark.sparkContext
       .hadoopConfiguration
-      .set("fs.s3a.access.key", "AKIA6GBME5L3FT5TZRAJ")
+      .set("fs.s3a.access.key", "")
   // Replace Key with your AWS secret key (You can find this on IAM 
   spark.sparkContext
       .hadoopConfiguration
-      .set("fs.s3a.secret.key", "UucSO73GpEQ4Z7RTYAwfdf9iB4l8wJl3LGVCZHBc")
+      .set("fs.s3a.secret.key", "")
   spark.sparkContext
       .hadoopConfiguration
       .set("fs.s3a.endpoint", "s3.amazonaws.com")
